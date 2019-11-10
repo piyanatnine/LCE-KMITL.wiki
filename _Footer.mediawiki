@@ -1,0 +1,44 @@
+Project Roadmap
+
+
+>Upload for Google Chrome(maybe)
+
+>>Language<<
+* HTML
+* CSS
+* JSS(json)
+* Python(Django)
+
+>>element for extension<<
+
+
+1. Page 
+
+
+    -Right Click Events 
+
+
+    -Context menu 
+
+
+Ref:
+
+2. Input
+
+
+    -Selection Word 
+
+
+Ref:
+
+3. Dictionary th-en, en-th (finish)
+
+
+    -Python 
+
+4.Logo
+
+
+    16*16, 128*128
+
+5.Scripts connected to Django (JSS -> Python)
